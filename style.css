@@ -11,7 +11,8 @@
   color-scheme:light;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;overflow-x:hidden;max-width:100%}
+@supports (overflow-x:clip){html,body{overflow-x:clip}}
 body{background:var(--bg);color:var(--text);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.9;overflow-x:hidden;transition:background .35s,color .35s}
 a{color:inherit;text-decoration:none}
 button{font-family:inherit}
@@ -184,7 +185,7 @@ blockquote{margin-top:1.6rem;border-inline-start:3px solid var(--gold);padding:1
 
 /* RESPONSIVE */
 @media (max-width:1100px){
-  .menu{position:fixed;top:0;inset-inline:0;height:100vh;flex-direction:column;align-items:center;justify-content:center;font-size:1.2rem;gap:1.6rem;background:var(--bg);opacity:0;visibility:hidden;transform:scale(1.03);transition:.3s}
+  .menu{position:fixed;top:0;inset-inline:0;height:100vh;flex-direction:column;align-items:center;justify-content:center;font-size:1.2rem;gap:1.6rem;background:var(--bg);opacity:0;visibility:hidden;transform:translateY(-12px);transition:.3s}
   .menu.open{opacity:1;visibility:visible;transform:none}
   .burger{display:block}
 }
