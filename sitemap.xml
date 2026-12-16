@@ -1,2 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://sadafkohan.ir/</loc><lastmod>2026-12-01</lastmod><priority>1.0</priority></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://sadafkohan.ir/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://sadafkohan.ir/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sadafkohan.ir/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sadafkohan.ir/"/>
+  </url>
+  <url>
+    <loc>https://sadafkohan.ir/?lang=en</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://sadafkohan.ir/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sadafkohan.ir/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sadafkohan.ir/"/>
+  </url>
+</urlset>
